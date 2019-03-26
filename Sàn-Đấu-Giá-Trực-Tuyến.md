@@ -1,4 +1,4 @@
-# SÀN ĐẤU GIÁ TRỰC TUYẾN
+## SÀN ĐẤU GIÁ TRỰC TUYẾN
 
 Là trưởng nhóm phát triển của một công ty phần mềm, bạn được yêu cầu phát triển một sàn đấu giá trực tuyến. Sàn đấu giá trực tuyến là hệ thống giúp kết nối `người mua` và `người bán` lại với nhau thông qua phương thức đấu giá. Hệ thống hỗ trợ người bán `đăng sản phẩm đấu giá` lên sàn giao dịch, từ đó người mua có thể `tìm kiếm` những sản phẩm quan tâm và thực hiện việc `đấu giá`. Sản phẩm sẽ thuộc về người mua nào ra giá cao nhất. Toàn bộ quá trình từ lúc đăng sản phẩm đến lúc thanh toán đều được thực hiện trực tuyến thông qua mạng Internet.
 
